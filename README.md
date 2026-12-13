@@ -1,6 +1,6 @@
 # Fintech Platform Users Analytics
 
-An interactive **Power BI** analytical suite covering **April 2023 – March 2024** to evaluate user acquisition and activation, geographic and merchant segment performance, user churn, payment reliability, and discount impact on revenue[cite: 3, 4, 5, 6, 7, 8].
+An interactive **Power BI** analytical suite covering **April 2023 – March 2024** to evaluate user acquisition and activation, geographic and merchant segment performance, user churn, payment reliability, and discount impact on revenue.
 
 ## Key Metrics (Apr 2023 – Mar 2024)
 | Metric | Value | Notes / Breakdown |
@@ -26,7 +26,3 @@ An interactive **Power BI** analytical suite covering **April 2023 – March 202
 - `Fintech_Platform_Users_Analytics.pbix` — Power BI report and data model[cite: 1]
 - `Fintech_Platform_Users_Analytics.pdf` — Exported report snapshot[cite: 2]
 - `README.md` — Documentation and analytical summary
-
-## How to Open
-1. Download or clone the repository.
-2. Open `Fintech_Platform_Users_Analytics.pbix` in **Power BI Desktop** to interact with slicers (`State`, `City`, `Business Type`, `Referral Source`, `Payment Mode`, and month/year filters)[cite: 3, 4, 5, 6, 7, 8].
