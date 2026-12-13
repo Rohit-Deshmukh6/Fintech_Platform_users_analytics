@@ -1,5 +1,7 @@
 # Fintech Platform Users Analytics
 
+Live Dashboard: [Click here!](https://app.powerbi.com/view?r=eyJrIjoiNDU0ODg1NzYtZDFlOS00NTc2LTg4Y2ItZGFlMGUzYzQ1YTA0IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
+
 An interactive **Power BI** analytical suite covering **April 2023 – March 2024** to evaluate user acquisition and activation, geographic and merchant segment performance, user churn, payment reliability, and discount impact on revenue.
 
 ## Key Metrics (Apr 2023 – Mar 2024)
